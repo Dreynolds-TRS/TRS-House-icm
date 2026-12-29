@@ -10,6 +10,15 @@ PM-side workflow (scheduling with Scott/Hayley, QC, billing).
 
 **New lead handoff**: Dillon introduces Hayley as the day-to-day point of contact and Scott as Project Manager. Dillon always provides his personal number for any concerns or questions.
 
+## Typical Job Size (from current Jobber data, 2026-12-29)
+- **Small / maintenance**: $150 – $1,500 (light bulbs, small repairs, paint touch-ups, minor plumbing/electrical)
+- **Mid-size / unit turns & upgrades**: $2,000 – $12,000 (full unit paints, kitchen updates, HVAC, multi-trade repairs)
+- **Larger projects**: $12,000 – $40,000 (clubhouse work, full house demos/restorations, bigger property upgrades)
+
+Most steady PM work sits in the $1,000 – $8,000 range. Larger tickets ($15k–$40k) come from multi-unit or common-area projects.
+
+**Sales guidance**: Welcome small-to-mid work to keep the crew busy and build relationships. Prioritize jobs that can clear 30%+ (especially multi-trade). Larger projects are good when they fit the schedule without crowding out steady mid-size flow.
+
 ## Team
 - **Dillon Reynolds** — Head of Sales and Operations
 - **Scott Bowden** — Project Manager

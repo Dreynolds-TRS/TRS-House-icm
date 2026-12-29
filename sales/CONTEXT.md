@@ -6,3 +6,7 @@ Commercial and property management sales work.
 - Quotes
 - Follow-ups
 - Outreach
+
+## Leadership
+- Property Management sales: Dillon Reynolds
+- Commercial sales: Dean Hardy

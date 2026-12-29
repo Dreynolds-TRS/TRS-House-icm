@@ -2,7 +2,7 @@
 
 New-target shortlist for PM sales. Focus: 20+ units, limited or no onsite maintenance team, properties 10+ years, reachable in Boise / Meridian / Eagle / Nampa cluster.
 
-## Targets
+## First Wave (this week)
 
 1. **208.properties**
    - Focus: Apartment communities and multi-property owners, tech-driven
@@ -11,32 +11,34 @@ New-target shortlist for PM sales. Focus: 20+ units, limited or no onsite mainte
    - Address: 250 W Bobwhite Ct #325, Boise, ID 83706
    - Notes: Veteran-owned, local. Good fit for response-speed pitch.
 
-2. **Johnson Property Management LLC** (existing client — follow-up)
-   - Focus: Medium-sized apartment communities + homes, since 1953
-   - Phone: (208) 884-3310
-   - Email: info@jpmidaho.com
-   - Address: 280 E Corporate Dr #230, Meridian, ID 83642
-   - Notes: Existing relationship. Follow up with Chris Ford. ~700 properties mentioned historically.
-
-3. **Park Place Property Management**
+2. **Park Place Property Management**
    - Focus: Homes, condos, apartment buildings, townhomes
    - Phone: (208) 377-3227
    - Email: pppm@parkplaceid.com
    - Address: 280 E Corporate Dr Ste 260 or 625 S Stratford Dr, Meridian
    - Notes: Larger local operator (51–200 employees). Multi-family presence.
 
-4. **TableRock Residential**
+3. **Nest Idaho Property Management**
+   - Focus: Residential and small multifamily across Treasure Valley
+   - Phone: (208) 369-4377
+   - Address: 410 S Orchard St Ste 144, Boise / Meridian presence
+   - Notes: Local, high review volume. Good for smaller multi-unit portfolios.
+
+## Additional Targets
+
+4. **Johnson Property Management LLC** (existing client — follow-up)
+   - Focus: Medium-sized apartment communities + homes, since 1953
+   - Phone: (208) 884-3310
+   - Email: info@jpmidaho.com
+   - Address: 280 E Corporate Dr #230, Meridian, ID 83642
+   - Notes: Existing relationship. Follow up with Chris Ford. ~700 properties mentioned historically.
+
+5. **TableRock Residential**
    - Focus: Third-party multifamily (market-rate, affordable, student, senior). 2,500+ units
    - Phone: (check site / LinkedIn for regional managers)
    - Website: tablerockres.com
    - Address: 800 W Main St Ste 1410, Boise / 1200 N Main St, Meridian
    - Notes: Institutional-scale. Regional Maintenance Director is a key contact.
-
-5. **Nest Idaho Property Management**
-   - Focus: Residential and small multifamily across Treasure Valley
-   - Phone: (208) 369-4377
-   - Address: 410 S Orchard St Ste 144, Boise / Meridian presence
-   - Notes: Local, high review volume. Good for smaller multi-unit portfolios.
 
 6. **Cornerstone Property Management**
    - Focus: ~500 residential units (mix of multi and single)
@@ -64,8 +66,8 @@ New-target shortlist for PM sales. Focus: 20+ units, limited or no onsite mainte
     - Notes: Group One cited with 100+ rental homes. Local operators.
 
 ## Priority approach
-- Start with 208.properties, Johnson PM (Chris Ford follow-up), and Park Place (local, reachable, multi-unit).
-- TableRock for larger multifamily volume.
+- First wave: 208.properties, Park Place, Nest Idaho.
+- Then Johnson PM (Chris Ford follow-up) and TableRock for larger volume.
 - Goal: reach a high-level PM or maintenance coordinator, not just leasing.
 
 _Last updated: 2026-12-29_

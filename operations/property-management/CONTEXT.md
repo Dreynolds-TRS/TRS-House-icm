@@ -6,6 +6,10 @@ PM-side workflow (scheduling with Scott/Hayley, QC, billing).
 
 **Scope**: One-stop maintenance solution — light bulb change to full remodel. Includes electrical, plumbing, HVAC, painting, drywall, and related work. Everything they need without juggling multiple vendors.
 
+**Margin target**: Above 30% gross profit.
+
+**New lead handoff**: Dillon introduces Hayley as the day-to-day point of contact and Scott as Project Manager. Dillon always provides his personal number for any concerns or questions.
+
 ## Team
 - **Dillon Reynolds** — Head of Sales and Operations
 - **Scott Bowden** — Project Manager

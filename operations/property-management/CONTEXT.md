@@ -6,6 +6,14 @@ PM-side workflow (scheduling with Scott/Hayley, QC, billing).
 
 **Scope**: One-stop maintenance solution — light bulb change to full remodel. Includes electrical, plumbing, HVAC, painting, drywall, and related work. Everything they need without juggling multiple vendors.
 
+## Team
+- **Dillon Reynolds** — Head of Sales and Operations
+- **Scott Bowden** — Project Manager
+- **Hayley Perterson** — Office Manager & Coordinator
+- **Colin Gould** — Estimator & Quality Control
+- **Jessica Reynolds** — AR & AP
+- **Field Techs**: Ryan Norton, Jeff Radmond, Dakota Neznanski, Hugo Aguilar, Manny Bell
+
 ## Confirmed Property Management Clients
 - 1st Rate Property Management
 - Atlas Real Estate
